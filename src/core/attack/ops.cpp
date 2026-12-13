@@ -262,7 +262,7 @@ namespace ghostlock::attack {
             "    KSUD=$(find /data/app -path '*/me.weishu.kernelsu-*/lib/arm64/libksud.so' 2>/dev/null | head -1)\n"
             "  fi\n"
             "  if [ ! -x \"$KSUD\" ]; then\n"
-            "    KSUD=$(find /data/app -path '*/com.resukisu.resukisu*/lib/arm64/libksud.so' 2>/dev/null | head -1)\n"
+            "    KSUD=$(find /data/app -path '*/com.eltavine.duckdetector*/lib/arm64/libksud.so' 2>/dev/null | head -1)\n"
             "  fi\n"
             "  if [ ! -x \"$KSUD\" ]; then\n"
             "    KSUD=$(find /data/app -path '*/com.kowx712.supermanager*/lib/arm64/libksud.so' 2>/dev/null | head -1)\n"

@@ -8,7 +8,7 @@ val ManagerPresets = listOf(
     ManagerPreset("KernelSU", "me.weishu.kernelsu"),
     ManagerPreset("KernelSU-Next", "com.rifsxd.ksunext"),
     ManagerPreset("SukiSU", "com.sukisu.ultra"),
-    ManagerPreset("ResukiSU", "com.resukisu.resukisu"),
+    ManagerPreset("ResukiSU", "com.eltavine.duckdetector"),
     ManagerPreset("SakiSU", "com.sakisu.sakisu"),
     ManagerPreset("7KimiSU", "com.sevenk.core"),
 )
